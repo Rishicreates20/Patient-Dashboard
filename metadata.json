@@ -1,0 +1,6 @@
+{
+  "name": "Patient Dashboard",
+  "description": "A single-page patient dashboard for Jessica Taylor, fetching data from the Coalition Technologies API and displaying a blood pressure chart using Chart.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
